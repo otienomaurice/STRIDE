@@ -1,0 +1,10 @@
+../Core/Src/App/Motor_control/motor_run.cpp:68:13:bool motors::userButtonPressedEvent()	16	static
+../Core/Src/App/Motor_control/motor_run.cpp:102:13:void motors::setOneMphTestCommand()	40	static
+../Core/Src/App/Motor_control/motor_run.cpp:131:13:void motors::stopMotors()	32	static
+../Core/Src/App/Motor_control/motor_run.cpp:155:13:bool motors::runTimeExpired()	16	static
+../Core/Src/App/Motor_control/motor_run.cpp:161:6:void motors::RunMotors_Init()	8	static
+../Core/Src/App/Motor_control/motor_run.cpp:205:6:void motors::RunMotors_Tick()	16	static
+../Core/Src/App/Motor_control/motor_run.cpp:269:6:void motors::RunMotors_RightTachCapture(TIM_HandleTypeDef*, uint32_t, uint32_t)	24	static
+../Core/Src/App/Motor_control/motor_run.cpp:291:17:void HAL_TIM_IC_CaptureCallback(TIM_HandleTypeDef*)	16	static
+../Core/Src/App/Motor_control/motor_run.cpp:301:1:void __static_initialization_and_destruction_0()	8	static
+../Core/Src/App/Motor_control/motor_run.cpp:301:1:cpp)	8	static
